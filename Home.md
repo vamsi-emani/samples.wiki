@@ -1,7 +1,7 @@
 #Maven mail chain crawler 
 
 A mail crawler that extracts hyperlinks on ```mail-archives.apache.org/mod_mbox/maven-users/```, generates seeds and downloads the mail contents into the output folder. User has the ability to configure the number of threads to generate links and download mails so as to improve the speed of processing. The crawler can also withstand internet connection loss for a specified timeout. 
-
+![<No Image>](http://qph.is.quoracdn.net/main-qimg-662849b4594aa6d4f58e2dde8ad04ecf?convert_to_webp=true)
 ###How to run
   *  Download the zip from git and extract contents. 
   *  On shell/command prompt, change directory to the extracted folder. 
